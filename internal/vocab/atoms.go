@@ -96,6 +96,7 @@ var families = []family{
 	})},
 	{name: "span", multi: numbered(upTo(12), func(n string) [][2]string { return pairs("grid-column", "span "+n) })},
 	{name: "order", multi: []multiVal{{"first", pairs("order", "-1")}, {"last", pairs("order", "1")}}},
+	{name: "scroll-x", static: pairs("overflow-x", "auto")},
 	{name: "hide", static: pairs("display", "none")}, // last atom of its block
 	{name: "hide-below", below: true},                // one per breakpoint; written after every breakpoint block
 }

@@ -1527,6 +1527,10 @@ svg {
   order: 1;
 }
 
+.tg-scroll-x {
+  overflow-x: auto;
+}
+
 .tg-hide {
   display: none;
 }
@@ -2096,6 +2100,9 @@ svg {
   }
   .xs\:tg-order\(last\) {
     order: 1;
+  }
+  .xs\:tg-scroll-x {
+    overflow-x: auto;
   }
   .xs\:tg-hide {
     display: none;
@@ -2668,6 +2675,9 @@ svg {
   .sm\:tg-order\(last\) {
     order: 1;
   }
+  .sm\:tg-scroll-x {
+    overflow-x: auto;
+  }
   .sm\:tg-hide {
     display: none;
   }
@@ -3238,6 +3248,9 @@ svg {
   }
   .md\:tg-order\(last\) {
     order: 1;
+  }
+  .md\:tg-scroll-x {
+    overflow-x: auto;
   }
   .md\:tg-hide {
     display: none;
@@ -3810,6 +3823,9 @@ svg {
   .lg\:tg-order\(last\) {
     order: 1;
   }
+  .lg\:tg-scroll-x {
+    overflow-x: auto;
+  }
   .lg\:tg-hide {
     display: none;
   }
@@ -4380,6 +4396,9 @@ svg {
   }
   .xl\:tg-order\(last\) {
     order: 1;
+  }
+  .xl\:tg-scroll-x {
+    overflow-x: auto;
   }
   .xl\:tg-hide {
     display: none;
