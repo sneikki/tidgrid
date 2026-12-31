@@ -396,6 +396,7 @@ token group, `Z` every name in `size`.
 | `tg-cols(1…6\|12)` | `display: grid; grid-template-columns: repeat(N, minmax(0, 1fr))` |
 | `tg-span(1…12)` | `grid-column: span N` |
 | `tg-order(first\|last)` | `order: -1`, `order: 1` |
+| `tg-scroll-x` | `overflow-x: auto` |
 | `tg-hide` | `display: none` |
 | `tg-hide-below(B)` | `display: none` under breakpoint B (B = a breakpoint name) |
 

@@ -51,10 +51,14 @@ In the tables below, `S` is every name in the `space` token group and `Z` is eve
 
 | Class | CSS |
 |---|---|
+| `tg-scroll-x` | `overflow-x: auto` |
 | `tg-hide` | `display: none` |
 | `tg-hide-below(B)` | `display: none` under breakpoint B |
 
 `B` is a breakpoint name. `tg-hide-below(B)` takes no breakpoint prefix.
+
+Put `tg-scroll-x` on the box around a wide table. On a narrow screen the
+box scrolls sideways if the table needs more room. Text can still wrap.
 
 ## Breakpoints
 

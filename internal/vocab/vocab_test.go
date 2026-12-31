@@ -196,6 +196,7 @@ func TestAtomTable(t *testing.T) {
 		"tg-row": "display: flex; flex-direction: row", "tg-col": "display: flex; flex-direction: column",
 		"tg-wrap": "flex-wrap: wrap", "tg-grow": "flex: 1 1 0; min-width: 0", "tg-fixed": "flex: none",
 		"tg-center": "margin-inline: auto", "tg-hide": "display: none",
+		"tg-scroll-x":     "overflow-x: auto",
 		"tg-order(first)": "order: -1", "tg-order(last)": "order: 1",
 		"tg-gap(sm)": "gap: " + sp, "tg-x-gap(sm)": "column-gap: " + sp, "tg-y-gap(sm)": "row-gap: " + sp,
 		"tg-pad(sm)": "padding: " + sp, "tg-pad-x(sm)": "padding-inline: " + sp, "tg-pad-y(sm)": "padding-block: " + sp,

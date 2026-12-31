@@ -737,6 +737,10 @@ ul {
   order: 1;
 }
 
+.tg-scroll-x {
+  overflow-x: auto;
+}
+
 .tg-hide {
   display: none;
 }
@@ -1126,6 +1130,9 @@ ul {
   }
   .sm\:tg-order\(last\) {
     order: 1;
+  }
+  .sm\:tg-scroll-x {
+    overflow-x: auto;
   }
   .sm\:tg-hide {
     display: none;
@@ -1517,6 +1524,9 @@ ul {
   }
   .md\:tg-order\(last\) {
     order: 1;
+  }
+  .md\:tg-scroll-x {
+    overflow-x: auto;
   }
   .md\:tg-hide {
     display: none;
